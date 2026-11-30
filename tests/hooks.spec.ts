@@ -34,6 +34,7 @@ test.beforeEach(async({page})=>{
    await page.goto("https://www.flipkart.com/")
 
 })
+
 test("test1-q", async()=>{
    console.log("add user")
 })
